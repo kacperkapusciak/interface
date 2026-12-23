@@ -15,7 +15,7 @@
   "targetDefaults": {
     "prepare": {
       "cache": true,
-      "syncGenerators": ["@universe/uniswap-nx:tsconfig-sync"]
+      "syncGenerators": []
     },
     "config:pull": {
       "dependsOn": ["^prepare"],
@@ -39,7 +39,7 @@
       "options": {
         "cwd": "{projectRoot}"
       },
-      "syncGenerators": ["@universe/uniswap-nx:tsconfig-sync"],
+      "syncGenerators": [],
       "dependsOn": ["^prepare", "prepare"],
       "inputs": [
         "{workspaceRoot}/package.json",
@@ -179,7 +179,7 @@
   },
   "sync": {
     "applyChanges": true,
-    "globalGenerators": ["@universe/uniswap-nx:tsconfig-sync"]
+    "globalGenerators": []
   },
   "parallel": 6,
   "defaultProject": "@universe/web",
