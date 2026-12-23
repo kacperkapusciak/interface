@@ -1,0 +1,11 @@
+
+Waiting for flows to complete...
+[Passed] new-wallet (32s)
+[Passed] favorite-token (1m 18s)
+[Passed] filters-and-sorts (56s)
+[Passed] search (1m 6s)
+[Passed] restore-missing-seed (2m 5s)
+[Passed] restore-new-device (1m 19s)
+
+6/6 Flows Passed in 7m 14s
+
